@@ -1,0 +1,38 @@
+# Build output
+# build/ stays tracked: it holds the Info.plist files required for TCC permissions
+bin/
+dist/
+/izavra
+# Compiled Swift bridge for Apple SDKs (built by `make build`)
+internal/adapters/apple/libbridge.a
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Dependency directories
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Local debug output
+/logs
